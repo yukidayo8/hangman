@@ -1,1 +1,1 @@
-# hangman
+# hangmanこの演習の目的は，Issueを使った作業管理を学ぶことである．
